@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Michael Scott",
+    "email": "michael.scott@dundermifflin.com",
+    "message": "I love your research tools! They help me with my paper on management."
+  },
+  {
+    "name": "Pam Beesly",
+    "email": "pam.beesly@gmail.com",
+    "message": "Can you add support for APA 7th edition citations?"
+  },
+  {
+    "name": "Jim Halpert",
+    "email": "jim.halpert@example.com",
+    "message": "Your plagiarism checker saved my thesis. Thank you!"
+  },
+  {
+    "name": "Dwight Schrute",
+    "email": "dwight.schrute@schrutefarms.com",
+    "message": "Question: Can I use LiterEra for agricultural research papers?"
+  },
+  {
+    "name": "Angela Martin",
+    "email": "angela.martin@outlook.com",
+    "message": "I found a bug in the paper summary generator. Please fix it ASAP."
+  }
+]

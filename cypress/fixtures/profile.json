@@ -1,0 +1,43 @@
+{
+  "userProfile": {
+    "_id": "65bc1234567890abcdef",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "johndoe@gmail.com",
+    "displayPicture": "https://res.cloudinary.com/dzzzaj58l/image/upload/v1234567890/literera-profiles/profile.jpg"
+  },
+  "updateProfile": {
+    "firstName": "Jonathan",
+    "lastName": "Doe"
+  },
+  "updateResponse": {
+    "message": "User updated successfully",
+    "user": {
+      "_id": "65bc1234567890abcdef",
+      "firstName": "Jonathan",
+      "lastName": "Doe",
+      "email": "johndoe@gmail.com",
+      "displayPicture": "https://res.cloudinary.com/dzzzaj58l/image/upload/v1234567890/literera-profiles/profile.jpg"
+    }
+  },
+  "uploadPictureResponse": {
+    "message": "Profile picture uploaded successfully",
+    "user": {
+      "_id": "65bc1234567890abcdef",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "johndoe@gmail.com",
+      "displayPicture": "https://res.cloudinary.com/dzzzaj58l/image/upload/v9876543210/literera-profiles/new-profile.jpg"
+    }
+  },
+  "deletePictureResponse": {
+    "message": "Profile picture deleted successfully",
+    "user": {
+      "_id": "65bc1234567890abcdef",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "johndoe@gmail.com",
+      "displayPicture": ""
+    }
+  }
+}

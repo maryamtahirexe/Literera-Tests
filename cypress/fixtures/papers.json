@@ -1,0 +1,48 @@
+{
+  "searchResponse": {
+    "success": true,
+    "results": [
+      {
+        "title": "Deep Learning for Natural Language Processing: A Survey",
+        "authors": ["John Smith", "Emily Johnson", "Michael Brown"],
+        "abstract": "This paper provides a comprehensive survey of deep learning techniques applied to natural language processing tasks. We discuss various architectures including RNNs, LSTMs, and Transformers...",
+        "venue": "International Conference on Machine Learning",
+        "year": 2023,
+        "citation_count": 245,
+        "relevance_score": 0.95,
+        "url": "https://example.com/paper1",
+        "pdf_url": "https://example.com/paper1.pdf"
+      },
+      {
+        "title": "Attention Mechanisms in Neural Networks",
+        "authors": ["Sarah Davis", "Robert Wilson"],
+        "abstract": "We present a detailed analysis of attention mechanisms and their applications in modern neural network architectures. Our experiments demonstrate significant improvements...",
+        "venue": "Neural Information Processing Systems",
+        "year": 2023,
+        "citation_count": 189,
+        "relevance_score": 0.92,
+        "url": "https://example.com/paper2",
+        "pdf_url": "https://example.com/paper2.pdf"
+      },
+      {
+        "title": "Transfer Learning in Computer Vision",
+        "authors": ["David Lee", "Jessica Martinez", "James Taylor"],
+        "abstract": "Transfer learning has revolutionized computer vision by enabling models trained on large datasets to be adapted for specific tasks with limited data...",
+        "venue": "IEEE Conference on Computer Vision",
+        "year": 2022,
+        "citation_count": 312,
+        "relevance_score": 0.89,
+        "url": "https://example.com/paper3",
+        "pdf_url": "https://example.com/paper3.pdf"
+      }
+    ]
+  },
+  "emptySearchResponse": {
+    "success": true,
+    "results": []
+  },
+  "errorSearchResponse": {
+    "success": false,
+    "message": "Failed to fetch papers. Please try again."
+  }
+}

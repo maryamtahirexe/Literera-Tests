@@ -1,0 +1,43 @@
+{
+  "name": "literera-cypress-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:env": "cypress run --spec 'cypress/e2e/environment-variables.cy.js'",
+    "cy:run:mock": "cypress run --spec 'cypress/e2e/api-mocking.cy.js'",
+    "cy:run:api": "cypress run --spec 'cypress/e2e/api-requests.cy.js'",
+    "cy:run:studio": "cypress open --spec 'cypress/e2e/cypress-studio.cy.js'",
+    "cy:run:visual": "cypress run --spec 'cypress/e2e/visual-regression.cy.js'",
+    "cy:run:all": "cypress run --spec 'cypress/e2e/*.cy.js'",
+    "cy:run:headed": "cypress run --headed",
+    "cy:verify": "cypress verify",
+    "cy:info": "cypress info",
+    "compare:visuals": "node compare-visuals.js"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "automation"
+  ],
+  "author": "LiterEra Team",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cypress/code-coverage": "^3.14.7",
+    "chai": "^6.2.1",
+    "csv-parse": "^6.1.0",
+    "cypress": "^15.7.1",
+    "cypress-file-upload": "^5.0.8",
+    "cypress-visual-regression": "^5.3.0",
+    "xlsx": "^0.18.5"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0"
+  }
+}

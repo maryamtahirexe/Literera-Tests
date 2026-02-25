@@ -1,0 +1,55 @@
+{
+  "validUser": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "dua.ehtisham69@gmail.com",
+    "password": "Duaa07sa"
+  },
+  "newUser": {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "email": "janesmith@gmail.com",
+    "password": "SecurePass@123"
+  },
+  "invalidUser": {
+    "firstName": "Invalid",
+    "lastName": "User",
+    "email": "invalidemail",
+    "password": "weak"
+  },
+  "userWithShortPassword": {
+    "firstName": "Short",
+    "lastName": "Pass",
+    "email": "shortpass@gmail.com",
+    "password": "Test@1"
+  },
+  "loginResponse": {
+    "message": "OTP sent successfully to your email",
+    "email": "johndoe@gmail.com"
+  },
+  "verifyOTPResponse": {
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1YmMxMjM0NTY3ODkwYWJjZGVmIiwiaWF0IjoxNzA2ODk2ODAwLCJleHAiOjE3MDc1MDE2MDB9.abcdefghijklmnopqrstuvwxyz123456",
+    "user": {
+      "_id": "65bc1234567890abcdef",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "johndoe@gmail.com",
+      "displayPicture": ""
+    }
+  },
+  "signupResponse": {
+    "message": "Verification email sent! Please check your Gmail inbox to verify your account."
+  },
+  "verifyEmailResponse": {
+    "message": "Email verified successfully! Welcome to LiterEra.",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1YmMxMjM0NTY3ODkwYWJjZGVmIiwiaWF0IjoxNzA2ODk2ODAwLCJleHAiOjE3MDc1MDE2MDB9.abcdefghijklmnopqrstuvwxyz123456",
+    "user": {
+      "_id": "65bc1234567890abcdef",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "janesmith@gmail.com",
+      "displayPicture": ""
+    }
+  }
+}

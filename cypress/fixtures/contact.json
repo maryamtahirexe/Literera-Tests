@@ -1,0 +1,25 @@
+{
+  "validContact": {
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "message": "I am interested in learning more about your research tools and how they can help with my academic work."
+  },
+  "invalidEmail": {
+    "name": "Bob Smith",
+    "email": "bobsmith@invalid",
+    "message": "This is a test message"
+  },
+  "emptyFields": {
+    "name": "",
+    "email": "",
+    "message": ""
+  },
+  "successResponse": {
+    "success": true,
+    "message": "Email sent successfully!"
+  },
+  "errorResponse": {
+    "success": false,
+    "message": "Error sending email."
+  }
+}

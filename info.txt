@@ -1,0 +1,76 @@
+117 landingpage
+
+Home Page (/) — 16 tests
+
+Hero section, brand name, tagline, intro paragraph
+All 4 feature cards (title, description, image)
+Bottom quote section
+Background image style presence + dim overlay
+Mobile & tablet responsive checks
+
+Services Page (/services) — 20 tests
+
+Page heading visibility
+Each of the 4 service blocks: title, all 3 bullet points, image
+Total block count assertion
+Alternating layout structure (text + image per block)
+Mobile/desktop responsive
+
+Contact Page (/contact) — Mock API — 25 tests
+
+Static content: heading, subtitle, email, phone, location, quote
+All 3 form fields + button presence and interactivity
+ Success path: green message, form clears, fixture response matched
+ Error path: red message shown, fixture error matched
+ Network error: forceNetworkError: true → "Network error. Please try again."
+ Loading state: "Sending..." button visible + disabled during in-flight request
+ Payload validation: correct body, POST method, Content-Type header
+mailto/tel link attributes
+
+Contact Page — Real API — 8 tests
+
+Real form submission → accepts 200 or 500 (SMTP may not be configured in CI)
+cy.request() direct calls to validate backend validation logic
+400 returned for empty name, email, message, or all three (matches your backend's guard clause exactly)
+
+Team Page (/team) — 22 tests
+
+Hero, "Meet the Founders" heading
+Both team members: name, role, bio snippet, photo, LinkedIn + GitHub links
+Vision section text
+Isaac Asimov quote + attribution
+All external links have rel="noopener noreferrer" (security check)
+Mobile/tablet responsive
+
+Cross-Page Navigation — 5 tests
+
+Direct navigation between all routes + status 200 for all 4 URLs
+
+
+
+
+
+
+
+landing extra
+143
+Navbar — 22 tests
+Logo and brand name presence, all 4 nav links + Sign In/Sign Up exist and route correctly, active link underline class per route, mobile hamburger toggle (open/close/navigate/X icon/auth links), and the sticky CSS class.
+
+Footer — 23 tests
+Brand column text, all three social links (Facebook, Instagram, LinkedIn) with target=_blank and rel="noopener noreferrer", all 4 Quick Links with correct href values, all 3 Resources links (/faqs, /privacy, /terms), contact info column (email, phone, location), dynamic copyright year, divider line, footer routing (clicking links navigates correctly), and responsive stacking on mobile.
+
+FAQ Page (/faqs) — 26 tests
+Heading/subtitle, search bar filtering by question text, answer text, case-insensitivity, "no results" empty state, clearing restores all items, search icon SVG. Accordion: 10 items rendered, default expanded state (index 0), expand/collapse toggle, mutual exclusion (opening one closes the other), chevron rotate-180 class on the active item. CTA block with correct mailto link. Quote section background image and dark overlay. Responsive on mobile.
+
+Terms & Conditions (/terms) — 21 tests
+Heading/subtitle, 14 sections rendered, spot-checks on sections 1/2/7/8/12/14, default expanded state (index 0), expand/collapse/mutual exclusion, Pakistan in Governing Law, chevron arrow, "Have Questions?" CTA with mailto link, quote section background + overlay, responsive checks.
+
+Privacy Policy (/privacy) — 27 tests
+Heading, subtitle, last-updated notice, intro paragraph. 10 sections rendered using h2.text-lg (Privacy uses h2 unlike the h3 in other pages). Default collapsed state (expandedSection starts null). Expand/collapse/mutual exclusion. Section 1's three subsections (Personal Info, Uploaded Docs, Auto-collected). bcrypt in Data Security. Age 13 in Children's Privacy. Contact block CTA. Quote section. Responsive including a mobile expand interaction.
+
+Layout Integration — 5 tests
+Navbar and Footer present on each of the 3 extra routes, plus HTTP 200 for all three routes via cy.request().
+
+
+
